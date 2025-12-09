@@ -1,0 +1,10 @@
+{
+  "quarter_name": "Q1",
+  "weeks": {
+    "W01": {
+      "sessions_count": 0,
+      "sessions_processed": 0,
+      "synthesized": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Core dependencies
+click>=8.1.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+pyyaml>=6.0
+openai>=1.0.0
+anthropic>=0.7.0
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+watchdog>=3.0.0
+colorama>=0.4.6
+rich>=13.0.0
+
+# Optional for PDF processing
+pypdf2>=3.0.0
+python-pptx>=0.6.23
+
+# Optional for local LLMs
+llama-cpp-python>=0.2.0
